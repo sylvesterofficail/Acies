@@ -7,6 +7,7 @@ const paths: Record<IconName, React.ReactNode> = {
   flow: <><rect x="3" y="3" width="6" height="6" rx="1.5" /><rect x="15" y="15" width="6" height="6" rx="1.5" /><path d="M6 9v3a3 3 0 0 0 3 3h6" /><path d="m13 13 2 2-2 2" /></>,
   cctv: <><path d="M3 6.5 16.5 3l2 6.5L5 13z" /><path d="m18.5 9.5 2.5-.7" /><path d="M8 12.2 9 16H4v4" /></>,
   panel: <><path d="M4 4h16l-2 10H6z" /><path d="M8 4 7 14M16 4l1 10M5 9h14" /><path d="M12 14v6M8 20h8" /></>,
+  rov: <><rect x="5" y="6" width="14" height="8" rx="1.5" /><path d="M12 2v4" /><circle cx="9" cy="10" r="1.2" /><path d="M7 14l-3 4M17 14l3 4M3 18h2M19 18h2" /><path d="M5 9H3M19 9h2" /></>,
   home: <><path d="M3 11 12 3l9 8" /><path d="M5 9.5V21h14V9.5" /><path d="M10 21v-5a2 2 0 0 1 4 0v5" /></>,
   wrench: <path d="M14.7 6.3a4 4 0 0 0 5 5L21 13a6 6 0 0 1-7.6 1.6L6 22l-4-4 7.4-7.4A6 6 0 0 1 11 3l1.7 1.3a4 4 0 0 0 2 2z" />,
   phone: <path d="M21 16.5v3a2 2 0 0 1-2.2 2A19 19 0 0 1 2.5 5.2 2 2 0 0 1 4.5 3h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.4 10.8a16 16 0 0 0 4.8 4.8l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z" />,

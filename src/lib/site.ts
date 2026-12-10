@@ -37,7 +37,7 @@ export const nav = [
 ];
 
 export type IconName =
-  | "code" | "globe" | "ai" | "flow" | "cctv" | "panel" | "home" | "wrench"
+  | "code" | "globe" | "ai" | "flow" | "cctv" | "panel" | "rov" | "home" | "wrench"
   | "phone" | "mail" | "chat" | "ig" | "pin" | "shield" | "bolt" | "spark" | "check" | "arrow";
 
 export type Service = {
@@ -114,6 +114,16 @@ export const services: Service[] = [
     forWho: "Homes, offices, clinics, schools and businesses tired of generators.",
   },
   {
+    slug: "rov",
+    icon: "rov",
+    lane: "physical",
+    title: "Work-Class ROV rental",
+    short: "Deepwater subsea robot for drilling support, rated from 1,000 m to 4,000 m+.",
+    long: "We rent out a Work-Class ROV (WROV) spread for offshore drilling and subsea work. It is a heavy-duty, unmanned underwater robot with HD cameras, sonar, two manipulator arms and hydraulic tools, piloted from the surface. It works at depths divers cannot reach, so drilling teams on Nigeria's deep offshore fields get 24/7 eyes and hands on the seabed without putting anyone in the water. Locally owned and operated, which supports Nigerian Content (NCDMB) requirements.",
+    includes: ["BOP & wellhead monitoring", "Guiding drill string & casing at spud", "Valve operation & BOP intervention", "Cutting, debris clearing & installs", "Seabed, riser & anchor inspection", "ROV pilots & technicians included"],
+    forWho: "Drilling contractors, operators and subsea service companies working offshore Nigeria and the Gulf of Guinea. Available per well, per campaign or on call-out.",
+  },
+  {
     slug: "support",
     icon: "wrench",
     lane: "physical",
@@ -146,6 +156,7 @@ export const industries = [
   { name: "Retail & wholesale", line: "Point of sale, stock control and branch reporting that works offline." },
   { name: "Finance", line: "Customer onboarding, records and reporting for cooperatives and microfinance." },
   { name: "Logistics & energy", line: "Dispatch, tracking and transaction pipelines for field operations." },
+  { name: "Oil & gas", line: "Work-Class ROV rental for offshore drilling support and subsea intervention." },
   { name: "Churches & NGOs", line: "Member records, giving, events and reporting for faith and non-profit groups." },
   { name: "Agriculture", line: "Farm records, produce tracking and solar power for remote sites." },
   { name: "Homes & estates", line: "CCTV, solar backup and, soon, full smart home control." },
