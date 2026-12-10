@@ -8,14 +8,14 @@ import { industries, inSentence, services, waLink } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Services",
-  description: "Custom software, websites, AI systems, automations, CCTV installation, solar panels and inverters, maintenance, and smart home automation (coming soon).",
+  description: "Custom software, websites, AI systems, automations, CCTV installation, solar panels and inverters, Work-Class ROV rental for offshore drilling, maintenance, and smart home automation (coming soon).",
 };
 
 export default function ServicesPage() {
   return (
     <>
       <PageHero kicker="Services" title="Everything your organisation runs on, from code to cables."
-        lede="Seven services delivered by one team, with an eighth on the way. Pick one, or let us combine them into a single system." />
+        lede="Eight services delivered by one team, with a ninth on the way. Pick one, or let us combine them into a single system." />
 
       <section className="pb-24">
         <div className="shell grid gap-12 lg:grid-cols-[280px_1fr] lg:gap-16">
